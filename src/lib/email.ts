@@ -25,7 +25,7 @@ export async function sendOtpEmail({ to, code, expiresInMinutes }: SendOtpEmailP
   return client.emails.send({
     from: EMAIL_FROM,
     to,
-    subject: "Your LearnTrack verification code",
-    text: `Your LearnTrack 6-digit verification code is: ${code}. It expires in ${expiresInMinutes} minutes.`,
+    subject: "Your Pragati verification code",
+    text: `Your Pragati 6-digit verification code is: ${code}. It expires in ${expiresInMinutes} minutes.`,
   });
 }

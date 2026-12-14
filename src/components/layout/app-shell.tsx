@@ -49,7 +49,7 @@ import {
   FIXTURE_NOTIFICATIONS,
   FIXTURE_PLAYLISTS,
   FIXTURE_USER_PROFILE,
-} from "@/lib/fixtures/learntrack-fixtures";
+} from "@/lib/fixtures/pragati-fixtures";
 import { cn } from "cn";
 
 const SIDEBAR_NAV = [

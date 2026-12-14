@@ -7,7 +7,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Progress } from "@/components/ui/progress";
 import { FixtureBanner } from "@/components/ui/state-panels";
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { FIXTURE_ACHIEVEMENTS } from "@/lib/fixtures/learntrack-fixtures";
+import { FIXTURE_ACHIEVEMENTS } from "@/lib/fixtures/pragati-fixtures";
 import { calculateCompletionPercentage } from "@/modules/playlists";
 
 const CATEGORY_LABELS: Record<string, string> = {

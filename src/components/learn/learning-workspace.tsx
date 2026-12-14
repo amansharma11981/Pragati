@@ -34,7 +34,7 @@ import {
 import { FixtureBanner } from "@/components/ui/state-panels";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Textarea } from "@/components/ui/textarea";
-import { FIXTURE_PLAYLISTS, type FixtureLecture } from "@/lib/fixtures/learntrack-fixtures";
+import { FIXTURE_PLAYLISTS, type FixtureLecture } from "@/lib/fixtures/pragati-fixtures";
 import { calculateCompletionPercentage, formatTimestampMmSs } from "@/modules/playlists";
 import { cn } from "cn";
 

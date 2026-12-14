@@ -27,7 +27,7 @@ import {
   FIXTURE_STUDY_TASKS,
   FIXTURE_USER_PROFILE,
   FIXTURE_WEEKLY_STUDY_DATA,
-} from "@/lib/fixtures/learntrack-fixtures";
+} from "@/lib/fixtures/pragati-fixtures";
 import { calculateCompletionPercentage, formatTimestampMmSs } from "@/modules/playlists";
 
 export default function DashboardPage() {

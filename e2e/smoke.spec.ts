@@ -1,12 +1,12 @@
 import { expect, test } from "@playwright/test";
 
-test.describe("LearnTrack routes smoke check", () => {
+test.describe("Pragati routes smoke check", () => {
   test("landing page, auth, dashboard, workspace, and admin render cleanly", async ({ page }) => {
     await page.goto("/");
     await expect(page.getByRole("heading", { name: /Learn with purpose/i })).toBeVisible();
 
     await page.goto("/login");
-    await expect(page.getByRole("heading", { name: /Sign in to LearnTrack/i })).toBeVisible();
+    await expect(page.getByRole("heading", { name: /Sign in to Pragati/i })).toBeVisible();
 
     await page.goto("/dashboard");
     await expect(page.getByRole("heading", { name: /Welcome back/i })).toBeVisible();

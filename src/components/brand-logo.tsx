@@ -42,7 +42,7 @@ export function BrandLogo({
       </span>
       <span className="flex flex-col leading-none">
         <span className="flex items-center gap-2 text-sm font-semibold tracking-tight text-foreground">
-          LearnTrack
+          Pragati
           {badgeText ? (
             <span className="rounded-md bg-primary/10 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-primary">
               {badgeText}

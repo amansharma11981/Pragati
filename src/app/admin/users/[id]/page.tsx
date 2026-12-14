@@ -8,7 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { EmptyState, FixtureBanner, LoadingState } from "@/components/ui/state-panels";
-import { FIXTURE_ADMIN_USERS, FIXTURE_PLAYLISTS } from "@/lib/fixtures/learntrack-fixtures";
+import { FIXTURE_ADMIN_USERS, FIXTURE_PLAYLISTS } from "@/lib/fixtures/pragati-fixtures";
 import { calculateCompletionPercentage } from "@/modules/playlists";
 
 function AdminUserDetailContent() {

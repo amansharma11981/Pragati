@@ -91,7 +91,7 @@ export function PlaylistImportDialog({
         <DialogHeader>
           <DialogTitle>Import YouTube Playlist</DialogTitle>
           <DialogDescription>
-            Paste a public YouTube playlist URL or playlist ID. LearnTrack fetches lecture metadata
+            Paste a public YouTube playlist URL or playlist ID. Pragati fetches lecture metadata
             server-side using YouTube Data API v3.
           </DialogDescription>
         </DialogHeader>

@@ -23,7 +23,7 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import { FIXTURE_ADMIN_USERS } from "@/lib/fixtures/learntrack-fixtures";
+import { FIXTURE_ADMIN_USERS } from "@/lib/fixtures/pragati-fixtures";
 
 export default function AdminUsersPage() {
   const [search, setSearch] = React.useState("");

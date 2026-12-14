@@ -116,7 +116,7 @@ export interface FixtureAuditLog {
 export const FIXTURE_USER_PROFILE = {
   id: "fixture-user-1",
   name: "Aarav Mehta",
-  email: "aarav.mehta@learntrack.dev",
+  email: "aarav.mehta@pragati.dev",
   role: "USER" as const,
   dailyStudyGoalMinutes: 90,
   timezone: "Asia/Kolkata",
@@ -620,7 +620,7 @@ export const FIXTURE_ACHIEVEMENTS: FixtureAchievement[] = [
     id: "ach-1",
     code: "FIRST_PLAYLIST",
     title: "Structured Starter",
-    description: "Import your first YouTube playlist into LearnTrack.",
+    description: "Import your first YouTube playlist into Pragati.",
     category: "PLAYLISTS",
     unlocked: true,
     unlockedAt: "Nov 18, 2026",
@@ -741,7 +741,7 @@ export const FIXTURE_ADMIN_USERS: FixtureAdminUser[] = [
   {
     id: "usr-1",
     name: "Aarav Mehta",
-    email: "aarav.mehta@learntrack.dev",
+    email: "aarav.mehta@pragati.dev",
     role: "USER",
     status: "ACTIVE",
     playlistsCount: 4,
@@ -832,7 +832,7 @@ export const FIXTURE_ADMIN_AUDIT_LOGS: FixtureAuditLog[] = [
   },
   {
     id: "log-103",
-    actorEmail: "system@learntrack.dev",
+    actorEmail: "system@pragati.dev",
     action: "CRON_DIGEST_DISPATCHED",
     targetType: "NotificationBatch",
     targetId: "batch-2026-12-12",

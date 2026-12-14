@@ -18,7 +18,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { EmptyState, FixtureBanner } from "@/components/ui/state-panels";
-import { FIXTURE_PLAYLISTS } from "@/lib/fixtures/learntrack-fixtures";
+import { FIXTURE_PLAYLISTS } from "@/lib/fixtures/pragati-fixtures";
 import { calculateCompletionPercentage, formatDurationCompact } from "@/modules/playlists";
 
 export default function PlaylistsPage() {

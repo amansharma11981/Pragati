@@ -1,4 +1,4 @@
-// LearnTrack Prisma Schema (PostgreSQL + Prisma 7)
+// Pragati Prisma Schema (PostgreSQL + Prisma 7)
 // All tables use snake_case plural names via @@map; fields use snake_case via @map where multi-word.
 
 generator client {

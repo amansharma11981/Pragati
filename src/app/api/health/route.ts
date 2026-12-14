@@ -3,7 +3,7 @@ import { apiSuccess } from "@/lib/api-response";
 export async function GET() {
   return apiSuccess({
     status: "ok",
-    service: "learntrack",
+    service: "pragati",
     timestamp: new Date().toISOString(),
   });
 }

@@ -22,7 +22,7 @@ export function LandingShowcase() {
                 <span className="size-2.5 rounded-full bg-amber-400/80" />
                 <span className="size-2.5 rounded-full bg-success" />
                 <span className="ml-2 font-mono text-xs text-muted-foreground">
-                  app.learntrack.dev / workspace
+                  app.pragati.dev / workspace
                 </span>
               </div>
               <TabsList>

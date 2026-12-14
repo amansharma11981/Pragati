@@ -31,7 +31,7 @@ import {
   FIXTURE_PLAYLISTS,
   FIXTURE_STUDY_GOALS,
   FIXTURE_STUDY_TASKS,
-} from "@/lib/fixtures/learntrack-fixtures";
+} from "@/lib/fixtures/pragati-fixtures";
 import { createStudyGoalSchema, type CreateStudyGoalInput } from "@/modules/study-planning";
 import { cn } from "cn";
 

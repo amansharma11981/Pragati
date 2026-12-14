@@ -25,7 +25,7 @@ import {
   FIXTURE_PLAYLISTS,
   FIXTURE_STUDY_HISTORY,
   FIXTURE_WEEKLY_STUDY_DATA,
-} from "@/lib/fixtures/learntrack-fixtures";
+} from "@/lib/fixtures/pragati-fixtures";
 import { calculateCompletionPercentage } from "@/modules/playlists";
 import { cn } from "cn";
 

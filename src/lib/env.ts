@@ -1,7 +1,7 @@
 import { z } from "zod";
 
 const publicEnvSchema = z.object({
-  NEXT_PUBLIC_APP_NAME: z.string().min(1).default("LearnTrack"),
+  NEXT_PUBLIC_APP_NAME: z.string().min(1).default("Pragati"),
   NEXT_PUBLIC_APP_URL: z.string().url().default("http://localhost:3000"),
 });
 
@@ -15,7 +15,7 @@ const serverEnvSchema = z.object({
   YOUTUBE_API_KEY: z.string().min(1).optional(),
   YOUTUBE_API_QUOTA_DAILY_LIMIT: z.coerce.number().int().positive().default(10000),
   RESEND_API_KEY: z.string().min(1).optional(),
-  EMAIL_FROM: z.string().min(1).default("LearnTrack <noreply@example.com>"),
+  EMAIL_FROM: z.string().min(1).default("Pragati <noreply@example.com>"),
   ADMIN_EMAILS: z.string().default(""),
 });
 

@@ -11,7 +11,7 @@ import {
   FIXTURE_ADMIN_AUDIT_LOGS,
   FIXTURE_ADMIN_PLATFORM_SERIES,
   FIXTURE_ADMIN_USERS,
-} from "@/lib/fixtures/learntrack-fixtures";
+} from "@/lib/fixtures/pragati-fixtures";
 
 export default function AdminOverviewPage() {
   const chartData = FIXTURE_ADMIN_PLATFORM_SERIES.map((item) => ({

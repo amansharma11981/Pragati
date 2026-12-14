@@ -2,7 +2,7 @@ import { createHash, randomInt, randomBytes } from "node:crypto";
 import { SignJWT, jwtVerify } from "jose";
 import { getServerEnv, requireServerEnv } from "@/lib/env";
 
-export const SESSION_COOKIE_NAME = "learntrack_session";
+export const SESSION_COOKIE_NAME = "pragati_session";
 
 export function generateSixDigitOtp(): string {
   return String(randomInt(100000, 1000000));

@@ -27,7 +27,7 @@ import {
   TableRow,
 } from "@/components/ui/table";
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { FIXTURE_PLAYLISTS } from "@/lib/fixtures/learntrack-fixtures";
+import { FIXTURE_PLAYLISTS } from "@/lib/fixtures/pragati-fixtures";
 import {
   calculateCompletionPercentage,
   formatDurationCompact,

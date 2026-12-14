@@ -35,7 +35,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { FixtureBanner } from "@/components/ui/state-panels";
-import { FIXTURE_HABITS } from "@/lib/fixtures/learntrack-fixtures";
+import { FIXTURE_HABITS } from "@/lib/fixtures/pragati-fixtures";
 import { createHabitSchema, type CreateHabitInput } from "@/modules/habits";
 import { cn } from "cn";
 

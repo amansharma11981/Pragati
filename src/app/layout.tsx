@@ -4,7 +4,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "LearnTrack — Learn with purpose. Track every step. Build consistency.",
+  title: "Pragati — Learn with purpose. Track every step. Build consistency.",
   description:
     "Convert YouTube playlists into structured learning journeys with lecture tracking, study timers, habits, planning, and analytics.",
 };
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const themeInitScript = `
 (function() {
   try {
-    var mode = localStorage.getItem('learntrack-theme') || 'system';
+    var mode = localStorage.getItem('pragati-theme') || 'system';
     var resolved = mode === 'system'
       ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
       : mode;

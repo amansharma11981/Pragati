@@ -14,7 +14,7 @@ import {
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { FixtureBanner } from "@/components/ui/state-panels";
 import { useIsClient } from "@/hooks/use-is-client";
-import { FIXTURE_ADMIN_PLATFORM_SERIES } from "@/lib/fixtures/learntrack-fixtures";
+import { FIXTURE_ADMIN_PLATFORM_SERIES } from "@/lib/fixtures/pragati-fixtures";
 
 export default function AdminAnalyticsPage() {
   const mounted = useIsClient();

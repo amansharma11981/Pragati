@@ -65,7 +65,7 @@ export function LandingNav() {
             </SheetTrigger>
             <SheetContent side="right" className="w-72">
               <SheetHeader>
-                <SheetTitle>LearnTrack</SheetTitle>
+                <SheetTitle>Pragati</SheetTitle>
               </SheetHeader>
               <div className="flex flex-col gap-2 px-4 py-2">
                 {NAV_LINKS.map((item) => (

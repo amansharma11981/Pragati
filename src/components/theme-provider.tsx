@@ -12,7 +12,7 @@ interface ThemeContextValue {
 
 const ThemeContext = React.createContext<ThemeContextValue | null>(null);
 
-const STORAGE_KEY = "learntrack-theme";
+const STORAGE_KEY = "pragati-theme";
 const listeners = new Set<() => void>();
 
 function getSystemTheme(): "light" | "dark" {

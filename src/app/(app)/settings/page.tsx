@@ -18,7 +18,7 @@ import {
 } from "@/components/ui/select";
 import { FixtureBanner } from "@/components/ui/state-panels";
 import { Switch } from "@/components/ui/switch";
-import { FIXTURE_USER_PROFILE } from "@/lib/fixtures/learntrack-fixtures";
+import { FIXTURE_USER_PROFILE } from "@/lib/fixtures/pragati-fixtures";
 import { updateProfileSchema, type UpdateProfileInput } from "@/modules/users";
 
 export default function SettingsPage() {

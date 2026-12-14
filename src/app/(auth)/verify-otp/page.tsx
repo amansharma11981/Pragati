@@ -134,7 +134,7 @@ function VerifyOtpContent() {
         </CardTitle>
         <CardDescription>
           {modeParam === "register"
-            ? "Confirm your email to complete your LearnTrack account registration."
+            ? "Confirm your email to complete your Pragati account registration."
             : "We sent a 6-digit security code to verify your session."}
         </CardDescription>
       </CardHeader>

@@ -69,7 +69,7 @@ const HOW_IT_WORKS = [
     step: "01",
     title: "Import a YouTube playlist",
     description:
-      "Paste a YouTube playlist URL. LearnTrack extracts all lectures, durations, and thumbnails cleanly.",
+      "Paste a YouTube playlist URL. Pragati extracts all lectures, durations, and thumbnails cleanly.",
   },
   {
     step: "02",
@@ -154,7 +154,7 @@ export default function LandingPage() {
             </h1>
 
             <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-              LearnTrack converts scattered YouTube playlists into structured learning journeys—combining
+              Pragati converts scattered YouTube playlists into structured learning journeys—combining
               lecture progress, resume timestamps, focus timers, daily habits, and consistency analytics in
               one calm workspace.
             </p>
@@ -310,7 +310,7 @@ export default function LandingPage() {
                 Ready to finish your next YouTube course?
               </h2>
               <p className="mt-1.5 text-sm text-muted-foreground">
-                Create your LearnTrack account with passwordless email OTP or explore the workspace.
+                Create your Pragati account with passwordless email OTP or explore the workspace.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-3">
@@ -332,7 +332,7 @@ export default function LandingPage() {
           <div className="space-y-2">
             <BrandLogo href="/" subtitle="Learn with purpose. Track every step. Build consistency." />
             <p className="text-xs text-muted-foreground">
-              © 2026 LearnTrack. Built with Next.js, PostgreSQL, Prisma, Redis, and YouTube APIs.
+              © 2026 Pragati. Built with Next.js, PostgreSQL, Prisma, Redis, and YouTube APIs.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-5 text-sm text-muted-foreground">

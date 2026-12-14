@@ -14,7 +14,7 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import { FIXTURE_ADMIN_AUDIT_LOGS } from "@/lib/fixtures/learntrack-fixtures";
+import { FIXTURE_ADMIN_AUDIT_LOGS } from "@/lib/fixtures/pragati-fixtures";
 
 export default function AdminAuditLogsPage() {
   const [query, setQuery] = React.useState("");

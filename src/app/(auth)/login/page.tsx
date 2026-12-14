@@ -56,7 +56,7 @@ export default function LoginPage() {
           Passwordless Authentication
         </div>
         <CardTitle className="text-2xl font-semibold tracking-tight">
-          Sign in to LearnTrack
+          Sign in to Pragati
         </CardTitle>
         <CardDescription>
           Enter your email address to receive a one-time 6-digit verification code.
@@ -121,7 +121,7 @@ export default function LoginPage() {
 
         <div className="flex flex-col gap-2 border-t border-border pt-4 text-center text-xs text-muted-foreground">
           <p>
-            New to LearnTrack?{" "}
+            New to Pragati?{" "}
             <Link href="/register" className="font-medium text-primary hover:underline">
               Create an account
             </Link>

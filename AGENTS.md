@@ -16,11 +16,11 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 <!-- END:nextjs-agent-upgrade -->
 
-# LearnTrack — Engineering & Architecture Guide (`AGENTS.md`)
+# Pragati — Engineering & Architecture Guide (`AGENTS.md`)
 
 ## 1. Product Purpose
 
-**LearnTrack** is a commercial multi-user SaaS learning productivity platform that converts YouTube playlists into structured learning journeys. Users can import playlists, track lecture completion and playback progress, run timed study sessions, build daily learning habits, schedule study plans, earn achievements, and analyze their learning consistency.
+**Pragati** is a commercial multi-user SaaS learning productivity platform that converts YouTube playlists into structured learning journeys. Users can import playlists, track lecture completion and playback progress, run timed study sessions, build daily learning habits, schedule study plans, earn achievements, and analyze their learning consistency.
 
 - **Tagline**: *Learn with purpose. Track every step. Build consistency.*
 - **Target Audience**: Content creators, students, developers, working professionals, and independent learners.
@@ -29,7 +29,7 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 ## 2. Architecture (Modular Monolith)
 
-LearnTrack is built as a **modular monolith** in Next.js App Router (`src/`). Never introduce unnecessary microservices.
+Pragati is built as a **modular monolith** in Next.js App Router (`src/`). Never introduce unnecessary microservices.
 
 ### Directory Layout
 

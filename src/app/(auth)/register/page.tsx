@@ -61,7 +61,7 @@ export default function RegisterPage() {
           Start Learning With Structure
         </div>
         <CardTitle className="text-2xl font-semibold tracking-tight">
-          Create your LearnTrack account
+          Create your Pragati account
         </CardTitle>
         <CardDescription>
           Verify your email with a 6-digit code—no password required.

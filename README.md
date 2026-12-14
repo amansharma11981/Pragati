@@ -1,8 +1,8 @@
-# LearnTrack
+# Pragati
 
 **Learn with purpose. Track every step. Build consistency.**
 
-LearnTrack is a commercial multi-user SaaS learning productivity platform that converts YouTube playlists into structured learning journeys. Users can import playlists, track lecture completion and resume timestamps, run timed study sessions, build daily learning habits, plan weekly study schedules, earn achievements, and analyze consistency with interactive analytics.
+Pragati is a commercial multi-user SaaS learning productivity platform that converts YouTube playlists into structured learning journeys. Users can import playlists, track lecture completion and resume timestamps, run timed study sessions, build daily learning habits, plan weekly study schedules, earn achievements, and analyze consistency with interactive analytics.
 
 ---
 
